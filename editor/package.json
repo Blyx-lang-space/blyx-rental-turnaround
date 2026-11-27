@@ -2,7 +2,7 @@
   "name": "blyx-rental-turnaround",
   "displayName": "Rental Turnaround for Blyx",
   "publisher": "RahulChaube",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Bind returned equipment to its rental ID and require cleaning or repair before reissue.",
   "license": "MIT",
   "engines": {

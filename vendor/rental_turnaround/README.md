@@ -2,7 +2,9 @@
 
 Bind returned equipment to its rental ID and require cleaning or repair before reissue.
 
-Logistics, utilities and production · framework · 0.1.1
+Logistics, utilities and production · framework · 0.1.2
+
+Framework bird: Sunbittern.
 
 ## Drive the workflow
 
@@ -32,10 +34,10 @@ blyxc native-run main.blyx -- issue 8 returned 8 damage 0 fixed 0 checked 0
 ## Try the published project
 
 ```sh
-nest demo rental_turnaround@0.1.1
+nest demo rental_turnaround@0.1.2
 blyxc native-run rental_turnaround-demo/main.blyx
 ```
 
-Install with `nest add rental_turnaround@0.1.1` and import `vendor::rental_turnaround::rental_turnaround`.
+Install with `nest add rental_turnaround@0.1.2` and import `vendor::rental_turnaround::rental_turnaround`.
 
 Maintained by Rahul Chaube. [Blyx](https://www.blyx-lang.space) · [GitHub](https://github.com/Rahulchaube1) · [LinkedIn](https://www.linkedin.com/in/rahulchaube1) · [Sponsor](https://github.com/sponsors/Rahulchaube1)
