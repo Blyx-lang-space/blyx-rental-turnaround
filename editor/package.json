@@ -1,0 +1,28 @@
+{
+  "name": "blyx-rental-turnaround",
+  "displayName": "Rental Turnaround for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Bind returned equipment to its rental ID and require cleaning or repair before reissue.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/rental_turnaround.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-rental-turnaround.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "rental_turnaround_start": {
+    "prefix": "rental_turnaround_start",
+    "body": "rental_turnaround_start()",
+    "description": "Rental Turnaround \u00b7 Bind returned equipment to its rental ID and require cleaning or repair before reissue."
+  },
+  "rental_turnaround_step": {
+    "prefix": "rental_turnaround_step",
+    "body": "rental_turnaround_step(${1:snapshot}, ${2:event}, ${3:value})",
+    "description": "Rental Turnaround \u00b7 Bind returned equipment to its rental ID and require cleaning or repair before reissue."
+  },
+  "rental_turnaround_command": {
+    "prefix": "rental_turnaround_command",
+    "body": "rental_turnaround_command(${1:snapshot})",
+    "description": "Rental Turnaround \u00b7 Bind returned equipment to its rental ID and require cleaning or repair before reissue."
+  },
+  "rental_turnaround_replay": {
+    "prefix": "rental_turnaround_replay",
+    "body": "rental_turnaround_replay(${1:events}, ${2:values})",
+    "description": "Rental Turnaround \u00b7 Bind returned equipment to its rental ID and require cleaning or repair before reissue."
+  },
+  "Import rental_turnaround": {
+    "prefix": "use_rental_turnaround",
+    "body": "use vendor::rental_turnaround::rental_turnaround;",
+    "description": "Import the installed Rental Turnaround module"
+  }
+}
